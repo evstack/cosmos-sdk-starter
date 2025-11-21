@@ -65,7 +65,7 @@ jobs:
     if: ${{ github.event_name == 'workflow_dispatch' }}
     permissions: "write-all"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Version Release
         uses: rollkit/.github/.github/actions/version-release@v0.4.1
         with:
